@@ -1,0 +1,7 @@
+{
+  "mod_name": "Bentley Car Mod",
+  "version": "1.0",
+  "author": "SFS Gaming V6",
+  "vehicle_model_url": "https://github.com/wardansharma123-oss/Bentley-mod/raw/refs/heads/main/blue_bentley.glb",
+  "replace_vehicle_id": "car_suv"
+}
